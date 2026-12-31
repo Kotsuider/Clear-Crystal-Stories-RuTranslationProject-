@@ -32,3 +32,17 @@
 __pycache__/
 SAVE_LABELS.md
 PATCH.txt
+
+# UniversalUpdater
+!/.manifestignore
+!/ПроверкаОбновленийПеревода.exe
+!/Обновить_Манифест.bat
+!/TrnTools/
+/TrnTools/*
+!/TrnTools/config.json
+!/TrnTools/manifest.json
+!/TrnTools/ManifestBuilder.exe
+!/TrnTools/UpdateManifest.ps1
+TrnTools/ManifestBuilder.exe
+TrnTools/UpdateManifest.ps1
+Обновить_Манифест.bat

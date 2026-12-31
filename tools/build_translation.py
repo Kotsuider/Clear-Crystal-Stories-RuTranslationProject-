@@ -81,5 +81,6 @@ def main():
         print(len(files), 'RLD,',count,'lines,',speakers,'speakers,',sum(map(len,labels.values())),'save labels')
 if __name__=='__main__':
     main()
-
-
+    import subprocess
+    from pathlib import Path
+    subprocess.run(['cmd.exe', '/d', '/c', 'Обновить_Манифест.bat'], cwd=Path(__file__).resolve().parents[1], check=True)

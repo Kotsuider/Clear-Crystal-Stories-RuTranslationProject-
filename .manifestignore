@@ -1,0 +1,9 @@
+*
+!/winmm.dll
+!/LoaderDll.dll
+!/LocaleEmulator.dll
+!/uif_config.json
+!/version.dll
+!/fontconf.ini
+!/translation/rld/*.rld
+!/translation/res/**/*.gyu

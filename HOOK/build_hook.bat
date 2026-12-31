@@ -12,4 +12,9 @@ if %ERRORLEVEL% equ 0 (
     echo [OK] version.dll successfully compiled to game folder!
 ) else (
     echo [ERROR] Compilation failed.
+    exit /b 1
 )
+chcp 65001 >nul
+call "%~dp0..\Обновить_Манифест.bat"
+if errorlevel 1 exit /b 1
+exit /b 0

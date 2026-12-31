@@ -2,3 +2,5 @@
 *.md text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf
+*.bat -text whitespace=cr-at-eol
+*.ps1 -text whitespace=cr-at-eol

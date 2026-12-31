@@ -18,6 +18,10 @@
 2. Распакуйте архив в папку игры. Установите шрифт `OUCTSfontD1.ttf` из корня игры и запустите `ExHIBIT.exe`.
 3. Профит!
 
+## Обновления перевода
+
+Закройте программу и запустите `ПроверкаОбновленийПеревода.exe`.
+
 ## Сборка
 
 Запустите `python -B tools/build_translation.py` из корня рабочего проекта. Нужны Pillow, NumPy, локальные `md`, `packages_clear/reference/speakers.md`, `UI_Translation` и утилиты Clear из папки основной игры. Задайте путь к ней в переменной среды `CLEAR_ROOT` (по умолчанию `E:\Games\Clear`). Сборка `version.dll` — `HOOK/build_hook.bat` (MinGW i686).

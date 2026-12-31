@@ -109,3 +109,6 @@ def install(force=False):
 
 if __name__=='__main__':
     install(force=True)
+    import subprocess
+    from pathlib import Path
+    subprocess.run(['cmd.exe', '/d', '/c', 'Обновить_Манифест.bat'], cwd=Path(__file__).resolve().parents[1], check=True)
